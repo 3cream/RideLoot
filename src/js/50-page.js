@@ -29,7 +29,7 @@
   function renderCounts() {
     const n = state.packs, c = ctaState();
     $('chipCount').textContent = n;
-    $('packChip').setAttribute('aria-label', 'Your packs: ' + n);
+    $('packChip').setAttribute('aria-label', 'Packs ' + n);
     document.querySelectorAll('[data-cta-label]').forEach((el) => { el.textContent = c.label; });
     $('fabT').textContent = c.t; $('fabS').textContent = c.s;
     fab.setAttribute('aria-label', c.say || c.label);

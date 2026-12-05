@@ -3,7 +3,26 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>RideLoot Giveaway Pack</title>
+<title>RideLoot: Rip the pack. Pull the keys.</title>
+<meta name="description" content="Every RideLoot pack holds one prize card, and one special pack holds the keys to a BMW M3 Competition. Your first pack is free. No purchase necessary.">
+<meta name="theme-color" content="#03060a">
+<link rel="canonical" href="https://rideloot.live/">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="RideLoot">
+<meta property="og:url" content="https://rideloot.live/">
+<meta property="og:title" content="RideLoot: Rip the pack. Pull the keys.">
+<meta property="og:description" content="One pack holds the keys to a BMW M3 Competition. Your first pack is free. No purchase necessary.">
+<meta property="og:image" content="https://rideloot.live/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="RideLoot: Rip the pack. Pull the keys. A white BMW M3 Competition under red garage lights.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="RideLoot: Rip the pack. Pull the keys.">
+<meta name="twitter:description" content="One pack holds the keys to a BMW M3 Competition. Your first pack is free. No purchase necessary.">
+<meta name="twitter:image" content="https://rideloot.live/assets/og.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;1,700;1,800;1,900&display=swap" rel="stylesheet">
@@ -39,7 +58,11 @@
 [hidden]{display:none !important}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 html.is-locked,html.is-locked body{overflow:hidden}
-body{margin:0;background:var(--night);color:var(--text);font-family:var(--font-body);font-size:17px;line-height:1.55;overflow-x:clip}
+body{margin:0;background:var(--night);color:var(--text);font-family:var(--font-body);font-size:17px;line-height:1.55;overflow-x:clip;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;text-rendering:optimizeLegibility}
+::selection{background:rgba(10,132,255,.45);color:#fff}
+.skip{position:fixed;left:16px;top:12px;z-index:100;padding:10px 18px;border-radius:999px;background:#fff;color:#03060a;font-weight:700;text-decoration:none;transform:translateY(-160%);transition:transform .2s}
+.skip:focus-visible{transform:none}
+main:focus{outline:none}
 body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:
   radial-gradient(1200px 700px at 86% -6%,rgba(10,132,255,.07),transparent 60%),
   radial-gradient(1000px 640px at -4% 0%,rgba(120,196,255,.06),transparent 60%),
@@ -48,7 +71,7 @@ body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opa
 img{max-width:100%;height:auto;display:block}
 a{color:var(--sky)}
 button{font:inherit;color:inherit}
-:focus-visible{outline:2px solid var(--sky);outline-offset:4px}
+:focus-visible{outline:2px solid var(--sky);outline-offset:4px;border-radius:4px}
 section[id]{scroll-margin-top:92px}
 .wrap{width:min(1296px,100% - 2 * var(--pad));margin-inline:auto}
 .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
@@ -71,7 +94,7 @@ section[id]{scroll-margin-top:92px}
 .eyebrow::before{content:"";flex:none;width:7px;height:7px;border-radius:50%;background:var(--brand);box-shadow:0 0 10px var(--brand)}
 .eyebrow--big{font-style:italic;font-weight:800;font-size:1.25rem;line-height:1;letter-spacing:.06em;text-transform:uppercase;color:var(--brand-hi);margin-bottom:12px}
 .eyebrow--big::before{width:7px;height:7px;border-radius:0;transform:rotate(45deg)}
-.lede{margin:0;color:var(--muted);font-size:1.06rem;max-width:42ch}
+.lede{margin:0;color:var(--muted);font-size:1.06rem;line-height:1.5;max-width:42ch;text-wrap:pretty}
 .fine{font-size:.88rem;color:var(--muted);margin:0}
 .fine a{color:var(--text)}
 
@@ -337,7 +360,7 @@ section[id]{scroll-margin-top:92px}
 .hero__halo{position:absolute;inset:-34% -58%;z-index:-1;border-radius:50%;pointer-events:none;background:radial-gradient(closest-side,rgba(10,132,255,.26),rgba(120,196,255,.12) 52%,transparent 72%)}
 .hero__tag{position:absolute;right:-17%;top:8%;z-index:2;padding:2px 12px 3px;background:#fff;color:#04070b;font-family:var(--font-display);font-style:italic;font-weight:800;font-size:1.3rem;line-height:1.15;text-transform:uppercase;transform:rotate(8deg) skewX(-8deg);box-shadow:4px 4px 0 var(--brand),0 8px 18px -4px rgba(0,0,0,.8)}
 .hero__copy{position:absolute;z-index:7;left:var(--pad);bottom:calc(var(--u) * 3.3);width:calc(var(--u) * 24);display:grid;gap:14px}
-.hero__lede{margin:0;font-family:var(--font-display);font-weight:600;font-size:clamp(1rem,calc(var(--u) * 1.12),1.3rem);line-height:1.25;letter-spacing:.025em;text-align:center;text-wrap:balance;color:#e6ecf1;text-shadow:0 1px 14px rgba(0,0,0,.75)}
+.hero__lede{margin:0;font-family:var(--font-display);font-weight:600;font-size:clamp(1.08rem,calc(var(--u) * 1.3),1.45rem);line-height:1.28;letter-spacing:.02em;text-align:center;text-wrap:balance;color:#e6ecf1;text-shadow:0 1px 14px rgba(0,0,0,.75)}
 .hero__btns{display:flex;gap:16px;flex-wrap:wrap;align-items:center;justify-content:center;width:100%}
 .hero__copy{justify-items:center}
 .hero__copy .npn{text-align:center}
@@ -471,8 +494,9 @@ button.pill--price[disabled] > span::before{content:"\2713\00a0"}
 .sheet__cap b{font-style:italic;font-weight:900;font-size:2.4rem;line-height:.8;letter-spacing:0;padding-right:.06em}
 .sheet__cap span:first-of-type{color:var(--muted)}
 .sheet__list{list-style:none;margin:0;padding:4svh 0 14svh}
-.sheet__item{display:grid;grid-template-columns:2.4rem minmax(0,1fr) auto;gap:4px 14px;align-items:baseline;padding:clamp(24px,5svh,46px) 0;border-top:1px solid var(--hair);opacity:.32;transition:opacity .35s;cursor:pointer}
+.sheet__item{display:grid;grid-template-columns:2.4rem minmax(0,1fr) auto;gap:4px 14px;align-items:baseline;padding:clamp(24px,5svh,46px) 0;border-top:1px solid var(--hair);opacity:.5;transition:opacity .35s;cursor:pointer}
 .sheet__item.is-on{opacity:1}
+@media (hover:hover){.sheet__item:not(.is-on):hover{opacity:.75}}
 .sheet__i{font-family:var(--font-display);font-weight:600;color:var(--muted);font-variant-numeric:tabular-nums}
 .sheet__name{margin:0;font-family:var(--font-display);font-style:italic;font-weight:900;font-size:clamp(1.9rem,3.5vw,3rem);line-height:.95;text-transform:uppercase;padding-right:.06em}
 .sheet__odds{font-family:var(--font-display);font-style:italic;font-weight:800;font-size:clamp(1.2rem,1.9vw,1.6rem);color:var(--tc);white-space:nowrap;font-variant-numeric:tabular-nums}
@@ -509,15 +533,15 @@ button.pill--price[disabled] > span::before{content:"\2713\00a0"}
 .final__scrim{position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(180deg,rgba(4,8,12,.5),rgba(4,8,12,.7))}
 .final__glass{position:relative;z-index:2;display:grid;justify-items:center;gap:18px;max-width:640px;margin-inline:auto;padding:clamp(44px,8vw,100px) 22px}
 /* foggy frosted-glass lettering sitting straight on the video, no panel */
-.final__glass .display span{color:rgba(255,255,255,.24);-webkit-text-stroke:.6px rgba(255,255,255,.26);text-shadow:0 0 26px rgba(255,255,255,.26),0 2px 8px rgba(0,0,0,.34)}
-.final__glass .display span.t-loot{color:rgba(150,200,255,.3);-webkit-text-stroke:.6px rgba(176,214,255,.34);text-shadow:0 0 28px rgba(90,160,255,.4),0 2px 8px rgba(0,0,0,.36);-webkit-background-clip:border-box;background:none}
+.final__glass .display span{color:rgba(255,255,255,.5);-webkit-text-stroke:.6px rgba(255,255,255,.38);text-shadow:0 0 26px rgba(255,255,255,.22),0 2px 10px rgba(0,0,0,.45)}
+.final__glass .display span.t-loot{color:rgba(150,200,255,.58);-webkit-text-stroke:.6px rgba(176,214,255,.48);text-shadow:0 0 28px rgba(90,160,255,.4),0 2px 8px rgba(0,0,0,.36);-webkit-background-clip:border-box;background:none}
 .final__glass .lede{color:rgba(236,243,249,.9);text-shadow:0 1px 10px rgba(0,0,0,.5)}
 /* see-through glass button + fainter fine print in the final section */
 .final__glass .btn{background:linear-gradient(180deg,rgba(120,185,255,.32),rgba(10,124,242,.28));-webkit-backdrop-filter:blur(8px) saturate(130%);backdrop-filter:blur(8px) saturate(130%);border:1px solid rgba(255,255,255,.34);color:rgba(255,255,255,.9);box-shadow:inset 0 1px 0 rgba(255,255,255,.4),0 16px 38px -16px rgba(10,132,255,.5)}
-.final__glass .npn{color:rgba(232,240,247,.5)}
+.final__glass .npn{color:rgba(232,240,247,.78);text-shadow:0 1px 8px rgba(0,0,0,.6)}
 @media (prefers-reduced-motion:reduce){.final__vid{display:none}}
 /* the no-purchase line under a main button: it breaks into even lines, and the extras after it wrap as one piece */
-.npn{text-wrap:balance;font-size:.64rem;line-height:1.4;letter-spacing:.02em}
+.npn{text-wrap:balance;font-size:.75rem;line-height:1.45;letter-spacing:.015em}
 .npn__main{display:block}
 .final .npn{margin:2px 0 0}
 .final .display > span{margin-inline:auto}
@@ -532,8 +556,15 @@ button.pill--price[disabled] > span::before{content:"\2713\00a0"}
 .foot nav a,.foot nav button,.foot nav > span{display:block;width:max-content;max-width:100%;margin:0 0 9px;padding:0;background:none;border:0;cursor:pointer;color:var(--text);text-decoration:none;text-align:left}
 .foot nav > span{cursor:default;color:var(--muted)}
 .foot nav a:hover,.foot nav button:hover{color:var(--brand)}
-.foot__legal{margin:22px 0 0;font-size:.72rem;line-height:1.55;max-width:120ch}
+.foot__legal{margin:22px 0 0;font-size:.8rem;line-height:1.6;max-width:110ch;text-wrap:pretty}
 .foot__end{display:flex;justify-content:space-between;align-items:flex-start;gap:20px;flex-wrap:wrap;margin-top:18px;font-size:.76rem}
+/* wide screens: the sign-up card and the link columns share one row */
+@media (min-width:1000px){
+  .foot .wrap{display:grid;grid-template-columns:minmax(0,34rem) minmax(0,1fr);column-gap:clamp(48px,7vw,120px);align-items:center}
+  .foot__cols{margin-top:0;padding-bottom:0;border-bottom:0;justify-content:end;grid-template-columns:repeat(2,minmax(0,15rem))}
+  .foot__legal,.foot__end{grid-column:1/-1}
+  .foot__legal{max-width:none;margin-top:48px;padding-top:28px;padding-right:max(0px,calc(100% - 880px));border-top:1px solid var(--hair)}
+}
 .tools summary{cursor:pointer;color:var(--text);font-weight:600;width:max-content}
 .tools__row{display:flex;gap:16px;flex-wrap:wrap;align-items:center;margin-top:14px}
 .tools select{min-height:44px;background:#020304;color:var(--text);border:1px solid rgba(255,255,255,.18);border-radius:10px;padding:8px 10px;font:inherit}
@@ -544,6 +575,7 @@ button.pill--price[disabled] > span::before{content:"\2713\00a0"}
   box-shadow:inset 0 1px 0 rgba(255,255,255,.6),inset 0 -2px 0 rgba(0,22,74,.3),0 calc(5px - var(--dy)) 0 #0046bd,0 calc(7px - var(--dy)) 0 #00102e,0 calc(22px - var(--dy)) 30px -10px rgba(10,132,255,.62);
   transform:translate(-50%,calc(100% + 44px));transition:transform .45s cubic-bezier(.2,.9,.25,1.1),box-shadow .2s cubic-bezier(.3,1.8,.5,1),filter .14s ease-out;
   -webkit-tap-highlight-color:transparent;touch-action:manipulation;-webkit-user-select:none;user-select:none}
+.fab:not(.is-on){visibility:hidden;transition:transform .45s cubic-bezier(.2,.9,.25,1.1),visibility 0s .45s}
 .fab.is-on{transform:translate(-50%,var(--dy))}
 @media (hover:hover){.fab.is-on:hover{--dy:-2px;filter:brightness(1.08);transition-duration:.2s}}
 .fab.is-on:active,.fab.is-on.is-down{--dy:4px;filter:brightness(.92);transition-duration:.06s}
@@ -684,8 +716,8 @@ button.hdr__pill{cursor:pointer}
   -webkit-backdrop-filter:blur(12px) saturate(160%);backdrop-filter:blur(12px) saturate(160%);
   box-shadow:inset 0 1px 0 rgba(255,255,255,.3),0 12px 26px -12px rgba(10,132,255,.55)}
 .estick b{font-family:var(--font-display);font-style:italic;font-weight:900;font-size:1.7rem;color:#fff;text-shadow:0 1px 6px rgba(0,30,90,.5)}
-.estick i{font-family:var(--font-display);font-style:normal;font-weight:700;font-size:.62rem;letter-spacing:.17em;text-transform:uppercase;color:#cfe6ff}
-@media (max-width:560px){.pcard__cta{gap:8px}.estick{height:50px;padding:0 15px}.estick b{font-size:1.4rem}}}}}
+.estick i{font-family:var(--font-display);font-style:normal;font-weight:700;font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:#cfe6ff}
+@media (max-width:560px){.pcard__cta{gap:8px}.estick{height:50px;padding:0 15px}.estick b{font-size:1.4rem}}
 .soldout{position:absolute;top:16px;right:16px;z-index:3;font-family:var(--font-display);font-style:italic;font-weight:800;text-transform:uppercase;letter-spacing:.05em;font-size:.82rem;color:#fff;background:#0b0e12;padding:7px 15px 8px;border-radius:999px;border:1px solid rgba(255,255,255,.22);box-shadow:0 8px 20px rgba(0,0,0,.35)}
 .pcard__meta--wrap{white-space:normal !important;text-wrap:balance;max-width:36ch}
 .pill--sold{display:inline-grid;place-items:center;flex:none;min-width:124px;height:58px;border-radius:12px;font-family:var(--font-display);font-style:italic;font-weight:800;text-transform:uppercase;letter-spacing:.03em;font-size:1.15rem;color:#9aa6b2;background:linear-gradient(180deg,#2b3036,#1a1e23);border:1px solid var(--hair-2)}
@@ -1100,6 +1132,7 @@ dialog.inside{padding:0;overflow-y:auto}
 <body>
 
 
+<a class="skip" href="#main">Skip to content</a>
 <header class="hdr" id="hdr">
   <div class="hdr__bar">
     <a class="brand" href="#top" aria-label="RideLoot, back to top">
@@ -1112,7 +1145,7 @@ dialog.inside{padding:0;overflow-y:auto}
     </nav>
     <div class="hdr__right">
       <button class="hdr__pill" type="button" data-freebtn>Free pack</button>
-      <button class="hdr__packs" id="packChip" type="button" aria-label="Your packs"><span class="hdr__packico" aria-hidden="true"></span><span id="chipWord">Packs</span><b id="chipCount">0</b></button>
+      <button class="hdr__packs" id="packChip" type="button"><span class="hdr__packico" aria-hidden="true"></span><span id="chipWord">Packs</span><b id="chipCount">0</b></button>
       <button class="hdr__icon hdr__menu" type="button" data-open="menuDlg" aria-label="Menu">
         <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
       </button>
@@ -1120,7 +1153,7 @@ dialog.inside{padding:0;overflow-y:auto}
   </div>
 </header>
 
-<main>
+<main id="main" tabindex="-1">
 
 <!-- ============ hero ============ -->
 <section class="hero" id="top" aria-labelledby="heroTitle">
@@ -1151,7 +1184,7 @@ dialog.inside{padding:0;overflow-y:auto}
     </div>
     <p class="fine npn"><span class="npn__main">No purchase necessary. All states excluding FL and NY.</span></p>
   </div>
-  <a class="spin" href="#pack" aria-label="Scroll to the pack">
+  <a class="spin" href="#pack" aria-label="Scroll: see the pack">
     <svg class="spin__ring" viewBox="0 0 100 100" aria-hidden="true"><defs><path id="spinPath" d="M50 50m-38 0a38 38 0 1 1 76 0a38 38 0 1 1-76 0"/></defs><text><textPath href="#spinPath" textLength="234">Scroll &#183; See the pack &#183; Scroll &#183; See the pack &#183;</textPath></text></svg>
     <span class="spin__arrow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></span>
   </a>
@@ -2336,7 +2369,7 @@ dialog.inside{padding:0;overflow-y:auto}
   function renderCounts() {
     const n = state.packs, c = ctaState();
     $('chipCount').textContent = n;
-    $('packChip').setAttribute('aria-label', 'Your packs: ' + n);
+    $('packChip').setAttribute('aria-label', 'Packs ' + n);
     document.querySelectorAll('[data-cta-label]').forEach((el) => { el.textContent = c.label; });
     $('fabT').textContent = c.t; $('fabS').textContent = c.s;
     fab.setAttribute('aria-label', c.say || c.label);

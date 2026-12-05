@@ -29,7 +29,11 @@
 [hidden]{display:none !important}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 html.is-locked,html.is-locked body{overflow:hidden}
-body{margin:0;background:var(--night);color:var(--text);font-family:var(--font-body);font-size:17px;line-height:1.55;overflow-x:clip}
+body{margin:0;background:var(--night);color:var(--text);font-family:var(--font-body);font-size:17px;line-height:1.55;overflow-x:clip;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;text-rendering:optimizeLegibility}
+::selection{background:rgba(10,132,255,.45);color:#fff}
+.skip{position:fixed;left:16px;top:12px;z-index:100;padding:10px 18px;border-radius:999px;background:#fff;color:#03060a;font-weight:700;text-decoration:none;transform:translateY(-160%);transition:transform .2s}
+.skip:focus-visible{transform:none}
+main:focus{outline:none}
 body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:
   radial-gradient(1200px 700px at 86% -6%,rgba(10,132,255,.07),transparent 60%),
   radial-gradient(1000px 640px at -4% 0%,rgba(120,196,255,.06),transparent 60%),
@@ -38,7 +42,7 @@ body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opa
 img{max-width:100%;height:auto;display:block}
 a{color:var(--sky)}
 button{font:inherit;color:inherit}
-:focus-visible{outline:2px solid var(--sky);outline-offset:4px}
+:focus-visible{outline:2px solid var(--sky);outline-offset:4px;border-radius:4px}
 section[id]{scroll-margin-top:92px}
 .wrap{width:min(1296px,100% - 2 * var(--pad));margin-inline:auto}
 .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
@@ -61,7 +65,7 @@ section[id]{scroll-margin-top:92px}
 .eyebrow::before{content:"";flex:none;width:7px;height:7px;border-radius:50%;background:var(--brand);box-shadow:0 0 10px var(--brand)}
 .eyebrow--big{font-style:italic;font-weight:800;font-size:1.25rem;line-height:1;letter-spacing:.06em;text-transform:uppercase;color:var(--brand-hi);margin-bottom:12px}
 .eyebrow--big::before{width:7px;height:7px;border-radius:0;transform:rotate(45deg)}
-.lede{margin:0;color:var(--muted);font-size:1.06rem;max-width:42ch}
+.lede{margin:0;color:var(--muted);font-size:1.06rem;line-height:1.5;max-width:42ch;text-wrap:pretty}
 .fine{font-size:.88rem;color:var(--muted);margin:0}
 .fine a{color:var(--text)}
 
